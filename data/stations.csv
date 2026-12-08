@@ -1544,7 +1544,7 @@ BSS001VSPT,07463X0084/P,38131,Les Côtes-d'Arey,38,Isère,4.86329,45.46595,376.0
 BSS001VSQE,07464X0005/SM3,38238,Moidieu-Détourbe,38,Isère,5.02524,45.49503,276.0,1987-02-25,2026-12-03,DG319,"Alluvions des vallées de Vienne (Véga, Gère, Vesonne, Sévenne)",PIEZOMETRE - CHEMIN CHARBONNIER (MOIDIEU-DETOURBE - BRGM 38) - BSH
 BSS001VTAU,07466X0054/F,38114,Clonas-sur-Varèze,38,Isère,4.79088,45.41429,157.34,2005-12-14,2026-12-04,DG395,Alluvions du Rhône depuis l'amont de la confluence du Gier jusqu'à l'Isère (hors plaine de Péage-du-Roussillon),PIEZOMETRE - LES BOURASSONES (CLONAS-SUR-VAREZE - BRGM 38)
 BSS001VTSN,07475X0008/F3,38311,Pommier-de-Beaurepaire,38,Isère,5.11225,45.36715,310.18,1999-03-16,2026-12-03,DG303,Alluvions de la Plaine de Bièvre-Valloire,PIEZOMETRE - VAL DU SUZON (POMMIER-DE-BEAUREPAIRE - BRGM 38) - BSH
-BSS001VTUD,07476X0029/S,38300,Penol,38,Isère,5.19018,45.36505,328.43,1989-10-23,2026-12-03,DG303,Alluvions de la Plaine de Bièvre-Valloire,PIEZOMETRE - BOIS DES BURETTES (PENOL - BRGM 38) - BSH
+BSS001VTUD,07476X0029/S,38300,Penol,38,Isère,5.19018,45.36505,328.43,1989-10-23,2026-12-07,DG303,Alluvions de la Plaine de Bièvre-Valloire,PIEZOMETRE - BOIS DES BURETTES (PENOL - BRGM 38) - BSH
 BSS001VTWN,07477X0048/F1,38274,Nantoin,38,Isère,5.27805,45.42526,448.32,1991-02-01,2026-12-03,DG303,Alluvions de la Plaine de Bièvre-Valloire,FORAGE - LA VIE (NANTOIN  - BRGM 38) - BSH
 BSS001VUVX,07488X0011/F,38405,Saint-Joseph-de-Rivière,38,Isère,5.69686,45.37578,409.0,1982-10-26,2026-12-03,DG341,Alluvions du Guiers - Herretang,PIEZOMETRE - CHAMP CAPTANT (ST-JOSEPH-DE-RIVIERE - BRGM 38) - BSH
 BSS001VVJY,07494X0026/CRUET,73096,Cruet,73,Savoie,6.10456,45.52219,272.89,1991-07-23,2026-11-30,DG314,Alluvions de l'Isère Combe de Savoie et Grésivaudan,PIEZOMETRE - MONUMENT AUX MORTS (CRUET - BRGM 73) - BSH
@@ -1676,7 +1676,7 @@ BSS001XSQT,07975X0081/PGB,38562,Vizille,38,Isère,5.76452,45.06946,283.52,2007-0
 BSS001XTMY,08014X0031/F,33333,Le Porge,33,Gironde,-1.10006,44.91035,18.0,2011-12-07,2026-10-12,,,
 BSS001XTMZ,08014X0032/PZ13,33214,Lacanau,33,Gironde,-1.14936,44.98491,19.0,2008-04-09,2026-10-20,FG045B,Sables et graviers plio-quaternaires des lacs médocains,LEDE DE PELLEGRINS (LACANAU-33)
 BSS001XTPQ,08018X0015/F,33333,Le Porge,33,Gironde,-1.11225,44.85776,18.0,2020-06-30,2026-10-14,,,
-BSS001XTQE,08018X0029/F,33333,Le Porge,33,Gironde,-1.13132,44.86661,13.92,2010-05-18,2026-12-03,,,PZ415 (PI-LE PORGE)
+BSS001XTQE,08018X0029/F,33333,Le Porge,33,Gironde,-1.13132,44.86661,13.92,2010-05-18,2026-12-07,,,PZ415 (PI-LE PORGE)
 BSS001XTQU,08021X0011/F,33214,Lacanau,33,Gironde,-1.07948,44.97927,18.0,2018-11-22,2026-10-20,FG102,"Calcaires, grès et faluns de l'Oligocène captif du littoral nord aquitain",STADE (LACANAU-33)
 BSS001XTRV,08022X0004/F,33503,Saumos,33,Gironde,-0.98925,44.91909,31.85,1997-10-06,2026-09-15,FG045B,Sables et graviers plio-quaternaires des lacs médocains,BOURG (SAUMOS - 33)
 BSS001XTRZ,08022X0008/SP1,33417,Sainte-Hélène,33,Gironde,-0.97607,44.95768,32.42,2004-07-01,2026-12-03,FG101,"Sables, grès et calcaires de l'Eocène captif du littoral nord aquitain",LEVADE SP1 (SAINTE-HELENE-33)
@@ -1817,7 +1817,7 @@ BSS001ZPKG,08285X0029/F1,33355,Rions,33,Gironde,-0.35217,44.66362,27.0,1992-06-0
 BSS001ZPMV,08288X0003/F3,33506,Sauveterre-de-Guyenne,33,Gironde,-0.08627,44.69283,91.15,1963-09-30,2026-12-03,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",COMMUNAL (SAUVETERRE-DE-GUYENNE-33)
 BSS001ZPNB,08288X0009/F2,33224,Landerrouet-sur-Ségur,33,Gironde,-0.02264,44.6536,35.49,1990-04-30,2026-09-22,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",RIVAL (LANDERROUET SUR SEGUR-33)
 BSS001ZPNH,08288X0015/P7,33283,Mesterrieux,33,Gironde,-0.0162,44.64076,19.0,2009-07-10,2026-12-04,FG043C,Molasses du bassin de la Garonne - Aval,LES ITHIERS (MESTERRIEUX - 33)
-BSS001ZPNK,08291X0001/F1,33277,Massugas,33,Gironde,0.08594,44.76822,33.16,1963-12-26,2026-12-03,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",PIVERT (MASSUGAS-33)
+BSS001ZPNK,08291X0001/F1,33277,Massugas,33,Gironde,0.08594,44.76822,33.16,1963-12-26,2026-12-07,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",PIVERT (MASSUGAS-33)
 BSS001ZPPW,08294X0011/F,24276,Monestier,24,Dordogne,0.28695,44.79011,82.0,2001-10-12,2026-11-09,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",LE VIGIER (MONESTIER-24)
 BSS001ZPRZ,08296X0022/P5,33520,Taillecavat,33,Gironde,0.17063,44.6655,34.56,2009-09-28,2026-12-03,FG043C,Molasses du bassin de la Garonne - Aval,BERLINGOT P5 (TAILLECAVAT-33)
 BSS001ZPVK,08302X0028/PUITS,24132,Conne-de-Labarde,24,Dordogne,0.55451,44.78031,125.0,2011-05-03,2026-12-03,FG116,Molasses et sables argileux du bassin de la Dordogne,LE TERME BLANC (CONNE-DE-LABARDE -24)
@@ -1924,7 +1924,7 @@ BSS002AUZN,08688X0023/PZ1,05008,Aspremont,05,Hautes-Alpes,5.72893,44.49344,718.0
 BSS002AWUU,08733X0003/FII,40046,Biscarrosse,40,Landes,-1.16398,44.39314,14.56,2001-02-09,2026-12-02,FG070,"Faluns, grès et calcaires de l'Aquitanien-Burdigalien (Miocène) majoritairement captif de l'Ouest du Bassin aquitain",F2 Plage
 BSS002AWVF,08733X0016/F1,40046,Biscarrosse,40,Landes,-1.16398,44.39314,24.94,1999-02-18,2026-12-02,FG083B,"Calcaires, grès et faluns de l'Oligocène majoritairement captif du Sud du Bassin aquitain",Ispes 1
 BSS002AWXM,08734X0016/F,40046,Biscarrosse,40,Landes,-1.1083,44.38593,37.82,2010-06-07,2026-12-04,,,PZ521 (PI-BISCARROSSE)
-BSS002AWXQ,08734X0019/F,40046,Biscarrosse,40,Landes,-1.13072,44.37513,31.4,2010-06-07,2026-12-03,,,PZ525 (PI-BISCARROSSE)
+BSS002AWXQ,08734X0019/F,40046,Biscarrosse,40,Landes,-1.13072,44.37513,31.4,2010-06-07,2026-12-07,,,PZ525 (PI-BISCARROSSE)
 BSS002AXJU,08738X0164/F,40217,Parentis-en-Born,40,Landes,-1.10492,44.3658,33.47,2010-06-07,2026-12-03,,,PZ520 (PI-PARENTIS EN BORN)
 BSS002AXYT,08742X0058/P4,40295,Saugnacq-et-Muret,40,Landes,-0.9451,44.436,49.5,1976-01-01,2026-12-04,FG045C,"Sables et graviers plio-quaternaires de la Leyre, cours d'eau côtiers et milieux associés",MILLET (SAUGNACQ-ET-MURET-40)
 BSS002AXYY,08742X0063/P.T9L,40332,Ychoux,40,Landes,-0.93541,44.37917,59.01,1976-01-01,2026-12-03,FG045D,Sables et graviers plio-quaternaires des étangs littoraux Born et Buch,BIREDIS (YCHOUX - 40)
@@ -2073,7 +2073,7 @@ BSS002CXKD,09267X0014/PIEZO1,40039,Betbezer-d'Armagnac,40,Landes,-0.15556,43.982
 BSS002CXKG,09267X0017/F,40039,Betbezer-d'Armagnac,40,Landes,-0.17204,43.97686,115.0,2000-12-13,2026-12-02,FG081,Calcaires du sommet du Crétacé supérieur majoritairement captif du Sud du Bassin aquitain,Périllet
 BSS002CXLF,09267X0040/F1,40087,Créon-d'Armagnac,40,Landes,-0.10558,43.99494,152.5,2008-04-22,2026-12-02,FG070,"Faluns, grès et calcaires de l'Aquitanien-Burdigalien (Miocène) majoritairement captif de l'Ouest du Bassin aquitain",F1 PEY-DE-BAYLE
 BSS002CXLG,09267X0041/F2,40087,Créon-d'Armagnac,40,Landes,-0.10558,43.99494,153.0,2008-04-22,2026-12-02,FG084,"Faluns, grès et sables de l'Helvétien (Miocène) majoritairement captif de l'Ouest du Bassin aquitain",F2 PEY-DE-BAYLE
-BSS002CXLS,09267X0202/PZ1,40265,Saint-Julien-d'Armagnac,40,Landes,-0.11645,43.98583,130.0,2015-10-28,2026-12-02,FG080C,Calcaires du Jurassique moyen et supérieur majoritairement captif au Sud du Lot,PZ1 - BROUSTET
+BSS002CXLS,09267X0202/PZ1,40265,Saint-Julien-d'Armagnac,40,Landes,-0.11645,43.98583,130.0,2015-10-28,2026-12-06,FG080C,Calcaires du Jurassique moyen et supérieur majoritairement captif au Sud du Lot,PZ1 - BROUSTET
 BSS002CXPT,09268X0210/F3,40087,Créon-d'Armagnac,40,Landes,-0.10558,43.99494,145.0,2001-05-01,2026-12-02,FG070,"Faluns, grès et calcaires de l'Aquitanien-Burdigalien (Miocène) majoritairement captif de l'Ouest du Bassin aquitain",ASA Créon-Lagrange
 BSS002CXPU,09268X0211/F,40087,Créon-d'Armagnac,40,Landes,-0.08661,44.00115,154.0,1988-10-01,2026-10-20,FG084,"Faluns, grès et sables de l'Helvétien (Miocène) majoritairement captif de l'Ouest du Bassin aquitain",Moulère
 BSS002CXPZ,09268X0216/F,40087,Créon-d'Armagnac,40,Landes,-0.06372,44.00884,145.0,2001-05-01,2026-12-02,FG084,"Faluns, grès et sables de l'Helvétien (Miocène) majoritairement captif de l'Ouest du Bassin aquitain",ASA Créon-Lagrange
@@ -2950,6 +2950,8 @@ BSS004PLRJ,BSS004PLRJ/X,13080,Le Puy-Sainte-Réparade,13,Bouches-du-Rhône,5.440
 BSS004PSXN,BSS004PSXN/X,44020,Bouguenais,44,Loire-Atlantique,-1.65532,47.18177,30.89,2026-09-25,2026-12-03,,,BOUGUENAIS - CHAUDIÈRES
 BSS004PZGE,BSS004PZGE/X,30156,Marguerittes,30,Gard,4.47804,43.85154,55.65,2026-01-08,2026-10-26,,,
 BSS004QBEB,BSS004QBEB/X,74208,Passy,74,Haute-Savoie,6.72495,45.92094,596.86,2026-01-29,2026-12-03,,,PZ1
+BSS004QLNG,BSS004QLNG/X,84031,Carpentras,84,Vaucluse,5.06079,44.03391,90.67,2026-03-13,2026-10-31,,,PIÉZOMÈTRE SYNDICAT
+BSS004QLNH,BSS004QLNH/X,84031,Carpentras,84,Vaucluse,5.06079,44.03391,90.67,2026-03-13,2026-10-31,,,PIÉZOMÈTRE SRV
 BSS004QRFN,BSS004QRFN/X,63263,Orcines,63,Puy-de-Dôme,2.99626,45.76932,834.81,2026-07-09,2026-12-03,,,MAAR D'ENVAL - F1 (ORCINES - 63)
 BSS004QRQV,BSS004QRQV/X,63285,Pontgibaud,63,Puy-de-Dôme,2.8641,45.83244,729.44,2026-07-09,2026-12-03,,,PZ CHEIRE DE PONTGIBAUD (PONTGIBAUD - 63)
 BSS004QTWA,BSS004QTWA/X,43241,Solignac-sur-Loire,43,Haute-Loire,3.87501,44.94219,931.17,2026-09-10,2026-12-03,,,PZ BESSON ROULON (SOLIGNAC SUR LOIRE - 43)

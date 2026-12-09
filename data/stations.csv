@@ -1690,7 +1690,7 @@ BSS001XUCU,08025X0017/F,33333,Le Porge,33,Gironde,-1.07104,44.90444,22.0,2020-07
 BSS001XUES,08026X0001/F1,33503,Saumos,33,Gironde,-0.98925,44.91909,32.39,1963-01-18,2026-12-03,FG103,"Faluns, grès et calcaires de l'Aquitanien-Burdigalien (Miocène) captif du littoral nord aquitain",PUITS (SAUMOS - 33)
 BSS001XUGC,08026X0036/F1,33528,Le Temple,33,Gironde,-0.98897,44.84092,36.86,1991-04-17,2026-12-03,FG075A,Calcaires du Cénomanien majoritairement captif du Nord du Bassin aquitain,TEMPLE 1 (LE TEMPLE-33)
 BSS001XUGN,08026X0046/F,33528,Le Temple,33,Gironde,-0.96824,44.87538,38.0,2020-06-30,2026-10-13,,,
-BSS001XUQW,08027X0152/F,33494,Salaunes,33,Gironde,-0.88381,44.88542,44.37,2010-05-28,2026-12-04,,,PZ110 (PI-SALAUNES)
+BSS001XUQW,08027X0152/F,33494,Salaunes,33,Gironde,-0.88381,44.88542,44.37,2010-05-28,2026-12-07,,,PZ110 (PI-SALAUNES)
 BSS001XWDV,08031X0241/F,33012,Arsac,33,Gironde,-0.68874,44.99681,33.0,1978-06-20,2026-09-30,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",
 BSS001XWGD,08031X0302/P1,33262,Macau,33,Gironde,-0.63792,44.99741,12.0,2007-06-27,2026-12-03,FG045A,"Sables, graviers et galets plio-quaternaires de l'Estuaire de la Gironde",CHATEAU MILLE ROSES (MACAU-33)
 BSS001XWNN,08032X0001/F1,33256,Ludon-Médoc,33,Gironde,-0.60381,44.98219,5.92,1960-01-29,2026-12-03,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",SYNDICAT (LUDON-MEDOC-33)
@@ -1817,7 +1817,7 @@ BSS001ZPKG,08285X0029/F1,33355,Rions,33,Gironde,-0.35217,44.66362,27.0,1992-06-0
 BSS001ZPMV,08288X0003/F3,33506,Sauveterre-de-Guyenne,33,Gironde,-0.08627,44.69283,91.15,1963-09-30,2026-12-03,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",COMMUNAL (SAUVETERRE-DE-GUYENNE-33)
 BSS001ZPNB,08288X0009/F2,33224,Landerrouet-sur-Ségur,33,Gironde,-0.02264,44.6536,35.49,1990-04-30,2026-09-22,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",RIVAL (LANDERROUET SUR SEGUR-33)
 BSS001ZPNH,08288X0015/P7,33283,Mesterrieux,33,Gironde,-0.0162,44.64076,19.0,2009-07-10,2026-12-04,FG043C,Molasses du bassin de la Garonne - Aval,LES ITHIERS (MESTERRIEUX - 33)
-BSS001ZPNK,08291X0001/F1,33277,Massugas,33,Gironde,0.08594,44.76822,33.16,1963-12-26,2026-12-07,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",PIVERT (MASSUGAS-33)
+BSS001ZPNK,08291X0001/F1,33277,Massugas,33,Gironde,0.08594,44.76822,33.16,1963-12-26,2026-12-06,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",PIVERT (MASSUGAS-33)
 BSS001ZPPW,08294X0011/F,24276,Monestier,24,Dordogne,0.28695,44.79011,82.0,2001-10-12,2026-11-09,FG114,"Sables, graviers, grès et calcaires de l'Eocène inférieur et moyen majoritairement captif du Nord du Bassin aquitain",LE VIGIER (MONESTIER-24)
 BSS001ZPRZ,08296X0022/P5,33520,Taillecavat,33,Gironde,0.17063,44.6655,34.56,2009-09-28,2026-12-03,FG043C,Molasses du bassin de la Garonne - Aval,BERLINGOT P5 (TAILLECAVAT-33)
 BSS001ZPVK,08302X0028/PUITS,24132,Conne-de-Labarde,24,Dordogne,0.55451,44.78031,125.0,2011-05-03,2026-12-03,FG116,Molasses et sables argileux du bassin de la Dordogne,LE TERME BLANC (CONNE-DE-LABARDE -24)
@@ -1923,9 +1923,9 @@ BSS002AUSQ,08681X0004/HY,26204,Montlaur-en-Diois,26,Drôme,5.42895,44.63339,800.
 BSS002AUZN,08688X0023/PZ1,05008,Aspremont,05,Hautes-Alpes,5.72893,44.49344,718.0,2009-07-16,2026-12-03,DG393,Alluvions du Buëch,Aspremont - Parking
 BSS002AWUU,08733X0003/FII,40046,Biscarrosse,40,Landes,-1.16398,44.39314,14.56,2001-02-09,2026-12-02,FG070,"Faluns, grès et calcaires de l'Aquitanien-Burdigalien (Miocène) majoritairement captif de l'Ouest du Bassin aquitain",F2 Plage
 BSS002AWVF,08733X0016/F1,40046,Biscarrosse,40,Landes,-1.16398,44.39314,24.94,1999-02-18,2026-12-02,FG083B,"Calcaires, grès et faluns de l'Oligocène majoritairement captif du Sud du Bassin aquitain",Ispes 1
-BSS002AWXM,08734X0016/F,40046,Biscarrosse,40,Landes,-1.1083,44.38593,37.82,2010-06-07,2026-12-04,,,PZ521 (PI-BISCARROSSE)
+BSS002AWXM,08734X0016/F,40046,Biscarrosse,40,Landes,-1.1083,44.38593,37.82,2010-06-07,2026-12-07,,,PZ521 (PI-BISCARROSSE)
 BSS002AWXQ,08734X0019/F,40046,Biscarrosse,40,Landes,-1.13072,44.37513,31.4,2010-06-07,2026-12-07,,,PZ525 (PI-BISCARROSSE)
-BSS002AXJU,08738X0164/F,40217,Parentis-en-Born,40,Landes,-1.10492,44.3658,33.47,2010-06-07,2026-12-03,,,PZ520 (PI-PARENTIS EN BORN)
+BSS002AXJU,08738X0164/F,40217,Parentis-en-Born,40,Landes,-1.10492,44.3658,33.47,2010-06-07,2026-12-07,,,PZ520 (PI-PARENTIS EN BORN)
 BSS002AXYT,08742X0058/P4,40295,Saugnacq-et-Muret,40,Landes,-0.9451,44.436,49.5,1976-01-01,2026-12-04,FG045C,"Sables et graviers plio-quaternaires de la Leyre, cours d'eau côtiers et milieux associés",MILLET (SAUGNACQ-ET-MURET-40)
 BSS002AXYY,08742X0063/P.T9L,40332,Ychoux,40,Landes,-0.93541,44.37917,59.01,1976-01-01,2026-12-03,FG045D,Sables et graviers plio-quaternaires des étangs littoraux Born et Buch,BIREDIS (YCHOUX - 40)
 BSS002AYZP,08744X0005/PZE,33042,Belin-Béliet,33,Gironde,-0.7702,44.457,43.29,1976-01-01,2026-12-03,FG045C,"Sables et graviers plio-quaternaires de la Leyre, cours d'eau côtiers et milieux associés",BOUTOX (BELIN-BELIET-33)
@@ -2749,7 +2749,7 @@ BSS002PMAT,12307X0011/KAWE1,97611,Mamoudzou,976,Mayotte,45.22084,-12.76911,12.83
 BSS002PMBF,12307X0023/KOUAL2,97611,Mamoudzou,976,Mayotte,45.17881,-12.80179,70.67,2000-09-27,2026-12-03,MG002,Volcanisme du massif du Mtsapere,PIÉZOMÈTRE DE KWALÉ 2 - MAMOUDZOU (976)
 BSS002PNML,12308X0086/PZ4,97608,Dzaoudzi,976,Mayotte,45.27976,-12.78593,21.01,2009-10-23,2026-12-04,MG003,Volcanisme de Petite Terre,PIÉZOMÈTRE DE LABATTOIR 4 - DZAOUDZI-LABATTOIR (976)
 BSS002PNXS,12312X0030/KAHA1,97614,Ouangani,976,Mayotte,45.12973,-12.82302,116.69,1992-11-13,2026-12-03,MG004,Volcanisme du massif du Digo,PIÉZOMÈTRE DE KAHANI 1 - OUANGANI (976)
-BSS002PNXW,12312X0034/MRERE1,97606,Chirongui,976,Mayotte,45.15869,-12.9067,18.51,1992-11-10,2026-12-06,MG005,Volcanisme du complexe Sud,PIÉZOMÈTRE DE MRERENI 1 CAMPAGNE 1999-2000 - CHIRONGUI (976)
+BSS002PNXW,12312X0034/MRERE1,97606,Chirongui,976,Mayotte,45.15869,-12.9067,18.51,1992-11-10,2026-12-07,MG005,Volcanisme du complexe Sud,PIÉZOMÈTRE DE MRERENI 1 CAMPAGNE 1999-2000 - CHIRONGUI (976)
 BSS002PNYJ,12312X0050/PORO,97606,Chirongui,976,Mayotte,45.1468,-12.89009,35.28,2003-11-19,2026-12-04,MG005,Volcanisme du complexe Sud,FORAGE DE POROANI
 BSS002PPKL,12313X0020/HANJ1,97607,Dembeni,976,Mayotte,45.2004,-12.87051,12.58,1992-11-10,2026-12-03,MG005,Volcanisme du complexe Sud,PIÉZOMÈTRE DE HAJANGUA 1- DEMBENI  (976)
 BSS002PPKM,12313X0021/TSARA1,97607,Dembeni,976,Mayotte,45.17288,-12.84018,12.43,2000-09-27,2026-12-03,MG005,Volcanisme du complexe Sud,FORAGE DE TSARARANO 1 - DEMBENI (976)

@@ -44,8 +44,32 @@ Niveles de Hub'Eau (BRGM); restricciones de VigiEau. Web: https://asensio94.gith
    su ficha (`https://asensio94.github.io/acuiferos-francia/#<bss_id>`), la clase en `status` (`muy bajo` o
    `bajo`) y en `value` los metros respecto a la mediana de ese mes en los demás años (negativo: por debajo).
    En `details` van el mes evaluado, la probabilidad, los años de referencia, el nivel en m NGF, si es el
-   mínimo de la serie y la masa de agua. Un test valida el fichero contra una copia del esquema de estado-iba
+   mínimo de la serie y la masa de agua, con su nombre (`water_body`) y su código (`water_body_code`, campo
+   propio que no cambia el contrato). Un test valida el fichero contra una copia del esquema de estado-iba
    (`tests/signals.schema.json`).
+10. **Conjunto evaluado.** `acuiferos/evaluated.py` escribe `docs/evaluated.json`, la propuesta «conjunto
+    evaluado» de [Terra Aperta](https://github.com/Asensio94/terra-aperta): una unidad por piezómetro con serie
+    (unos 2 960), con o sin señal, para que un cero signifique siempre una medida. Cada unidad lleva:
+    - `status: "evaluated"` si el último mes completo tiene clase, con la clase (`class`: `very_low` … `very_high`),
+      la probabilidad (`p`) y los años de referencia (`years`); `status: "no_data"` si no la tiene, con el motivo
+      en `reason`: `no_data` (ninguna medida ese mes), `incomplete` (pocas medidas) o `short_record` (menos de
+      15 años de referencia). No hay `value`/`of`: un piezómetro no se cuenta en días, se clasifica.
+    - `signal`: el `id` de su señal en `signals.json` (el mismo `bss_id`) si está en «bajo» o «muy bajo»; si no,
+      `null`.
+    - `territory`: la masa de agua subterránea, `{"scheme": "fr-sandre-mesout-edl2019", "code": "HG103"}`, o
+      `null` si Hub'Eau no le asigna ninguna (unos 260 piezómetros). Es el código de `codes_masse_eau_edl` de
+      Hub'Eau (se guarda solo el primero), del referencial de masas de agua subterránea del Sandre en su versión
+      «état des lieux 2019», la de los SDAGE 2022-2027: los 532 códigos que usamos están en la capa
+      `MasseDEauSouterraine_VEDL2019` del servicio WFS del Sandre, con el mismo nombre salvo un apóstrofo; en las
+      versiones de 2013 y 2016 falta una cuarta parte. Hub'Eau no declara la versión: está deducida de ese cruce
+      (diciembre de 2026).
+
+    `territories` suma por masa los piezómetros, los evaluados, los `no_data` y los bajos o muy bajos; el
+    Champigny (HG103) en noviembre de 2026: 22 = 15 evaluados + 7 sin dato, 4 bajos o muy bajos. Como el
+    fichero pesa unos 640 kB (unos 70 kB comprimido), `docs/evaluated-territories.json` repite la cabecera y
+    `territories` sin las unidades (unos 70 kB, 12 kB comprimido). Los tests comprueban que cada señal tiene su
+    unidad, que un piezómetro en clase normal sale con `signal: null`, que uno sin referencia sale como `no_data`
+    y no como cero, y que los totales por masa cuadran con las unidades, también sobre los datos guardados.
 
 ## Contraste / validación
 
@@ -111,13 +135,15 @@ python -m pytest -q
 | `data/departements.geojson` | Contornos de departamento simplificados |
 
 En la web (rama `gh-pages`, rehecha cada día) se publican además `puntos.json`, una ficha por piezómetro en
-`p/<bss_id>.json` y `signals.json`.
+`p/<bss_id>.json`, `signals.json`, `evaluated.json` y `evaluated-territories.json`.
 
 ## Fuentes y licencias
 
 - Niveles: [Hub'Eau, API Piézométrie](https://hubeau.eaufrance.fr/page/api-piezometrie), banco
   [ADES](https://ades.eaufrance.fr/) (BRGM y productores), Licence Ouverte 2.0.
 - Restricciones: [VigiEau](https://vigieau.gouv.fr/), Ministerio de la Transición Ecológica, Licence Ouverte 2.0.
+- Masas de agua subterránea: códigos y nombres de Hub'Eau, del referencial del
+  [Sandre](https://www.sandre.eaufrance.fr/) (versión état des lieux 2019), contrastados con su servicio WFS.
 - Contornos: IGN Admin Express vía [france-geojson](https://github.com/gregoiredavid/france-geojson), Licence Ouverte.
 - Código: MIT. Datos propios (medias mensuales y clases): CC BY 4.0.
 

@@ -32,7 +32,9 @@ def signal(p: Point, latest: dict | None) -> dict:
     where = s["commune"] or s["code_bss"]
     details = {"code_bss": s["code_bss"], "month": r.month, "p": r.p, "years": r.years,
                "level": round(r.value, 2), "record": r.record == "low",
-               "water_body": s["water_body_name"] or None, "department": s["department"] or None}
+               "water_body": s["water_body_name"] or None,
+               # Its code in the Sandre referential (see evaluated.SCHEME), to join with evaluated.json.
+               "water_body_code": s["water_body"] or None, "department": s["department"] or None}
     if s["lon"] and s["lat"]:
         details["point"] = [float(s["lon"]), float(s["lat"])]
     return {

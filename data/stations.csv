@@ -1427,7 +1427,7 @@ BSS001TQHQ,06988X0246/WL03,69279,Jonage,69,Rhône,5.0186,45.7976,179.0,2007-03-1
 BSS001TQVJ,06991X0220/PZ,01027,Balan,01,Ain,5.09963,45.8369,195.0,2002-10-15,2026-12-13,,,Piézomètre de Balan
 BSS001TRJH,06993X0087/F6,01390,Saint-Vulbas,01,Ain,5.28516,45.8374,208.21,1979-01-20,2026-12-17,DG390,Alluvions plaine de l'Ain Sud,PIEZOMETRE - STATION ESSENCE (ST-VULBAS - BRGM 01) - BSH
 BSS001TRPH,06993X0226/MEXI_2,01244,Meximieux,01,Ain,5.22079,45.89573,218.77,1983-08-31,2026-12-17,DG390,Alluvions plaine de l'Ain Sud,PIEZOMETRE - BORD AUTOROUTE (MEXIMIEUX - BRGM 01) - BSH
-BSS001TRUF,06995C0208/S1,69277,Genas,69,Rhône,5.04633,45.73258,227.6,1988-02-03,2026-12-15,DG334,"Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et alluvions de l'Ozon",PIEZOMETRE - CHAMPS DES BOUVARETS (GENAS  - BRGM 69) - BSH
+BSS001TRUF,06995C0208/S1,69277,Genas,69,Rhône,5.04633,45.73258,227.6,1988-02-03,2026-12-20,DG334,"Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et alluvions de l'Ozon",PIEZOMETRE - CHAMPS DES BOUVARETS (GENAS  - BRGM 69) - BSH
 BSS001TRUX,06995C0271/S,69277,Genas,69,Rhône,5.037,45.74878,215.0,1987-06-16,2026-12-17,DG334,"Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et alluvions de l'Ozon",PIEZOMETRE - POSTE DE GAZ (GENAS  - BRGM 69) - BSH
 BSS001TTQQ,07004X0046/D6-20,01073,Ceyzérieu,01,Ain,5.74824,45.82815,232.0,2005-11-23,2026-12-16,DG330,Alluvions Rhône marais de Chautagne et de Lavours,PIEZOMETRE - MARAIS DE LAVOURS (CEYZERIEU - BRGM 01) - BSH
 BSS001TUNZ,07013X0011/F225A,74225,Rumilly,74,Haute-Savoie,5.9444,45.86624,347.0,2004-01-01,2026-09-13,DG511,Formations variées de l'Avant-Pays savoyard dans BV du Rhône,PUITS N°1 DE MADRID
@@ -1438,10 +1438,10 @@ BSS001TWSV,07032X0008/S,74173,Megève,74,Haute-Savoie,6.6175,45.857,1030.0,2004-
 BSS001TXAH,07034X0008/F1,74143,Les Houches,74,Haute-Savoie,6.79847,45.88989,990.0,2004-01-01,2026-09-13,DG364,Alluvions de l'Arve (superficielles et profondes),FORAGE DU CLAIR TEMPS
 BSS001TXPY,07061X0073/F,17306,Royan,17,Charente-Maritime,-1.02523,45.63389,23.0,2016-08-02,2026-12-01,FG073A,Multicouches calcaire captif du Turonien-Coniacien-Santonien du Nord-Ouest du Bassin aquitain,
 BSS001TXQA,07061X0075/S,17461,Vaux-sur-Mer,17,Charente-Maritime,-1.0603,45.64492,9.0,2012-04-02,2026-12-01,FG073A,Multicouches calcaire captif du Turonien-Coniacien-Santonien du Nord-Ouest du Bassin aquitain,BEL AIR
-BSS001TXRH,07062X0004/F1,17421,Saujon,17,Charente-Maritime,-0.92778,45.67139,4.0,2014-07-20,2026-12-01,FG093,Multicouche calcaire du Turonien-Coniacien-Santonien dans les bassins versants de la Charente et de la Seudre,
+BSS001TXRH,07062X0004/F1,17421,Saujon,17,Charente-Maritime,-0.92778,45.67139,4.0,2014-07-20,2026-12-02,FG093,Multicouche calcaire du Turonien-Coniacien-Santonien dans les bassins versants de la Charente et de la Seudre,
 BSS001TXRW,07062X0017/17,17097,Le Chay,17,Charente-Maritime,-0.89721,45.6414,9.0,2012-04-02,2026-11-28,FG093,Multicouche calcaire du Turonien-Coniacien-Santonien dans les bassins versants de la Charente et de la Seudre,
 BSS001TXSG,07062X0027/F,17228,Médis,17,Charente-Maritime,-0.96607,45.64255,17.0,2015-01-19,2026-12-10,FG073A,Multicouches calcaire captif du Turonien-Coniacien-Santonien du Nord-Ouest du Bassin aquitain,
-BSS001TXSN,07062X0033/P3,17097,Le Chay,17,Charente-Maritime,-0.89721,45.6414,8.0,2012-04-02,2026-12-01,FG093,Multicouche calcaire du Turonien-Coniacien-Santonien dans les bassins versants de la Charente et de la Seudre,
+BSS001TXSN,07062X0033/P3,17097,Le Chay,17,Charente-Maritime,-0.89721,45.6414,8.0,2012-04-02,2026-12-02,FG093,Multicouche calcaire du Turonien-Coniacien-Santonien dans les bassins versants de la Charente et de la Seudre,
 BSS001TXSQ,07062X0035/F,17306,Royan,17,Charente-Maritime,-1.04317,45.62295,6.0,2014-07-25,2026-12-01,FG073A,Multicouches calcaire captif du Turonien-Coniacien-Santonien du Nord-Ouest du Bassin aquitain,
 BSS001TXYQ,07063X0070/F,17307,Sablonceaux,17,Charente-Maritime,-0.88808,45.7128,19.0,2003-05-28,2026-12-10,FG076,"Calcaires, grès et sables de l'Infra-Cénomanien-Cénomanien libre dans les bassins versants de la Charente et de la Seudre",LE PONT DE SABLONCEAUX PIÉZO
 BSS001TYML,07067X0044/F,17015,Arces,17,Charente-Maritime,-0.85963,45.55303,9.5,2014-07-20,2026-12-02,FG073A,Multicouches calcaire captif du Turonien-Coniacien-Santonien du Nord-Ouest du Bassin aquitain,
@@ -1490,7 +1490,7 @@ BSS001UNAB,07204X0105/F,42200,Saint-André-le-Puy,42,Loire,4.24654,45.64792,358.
 BSS001UNYH,07208X0197/F1C,42222,Saint-Galmier,42,Loire,4.30626,45.60545,385.0,1999-05-21,2026-12-17,GG091,Sables et marnes du bassin tertiaire de la Plaine du Forez libre,PIEZOMETRE - SERRES (SAINT-GALMIER - BRGM 42) - BSH
 BSS001UPJY,07221D0023/S,69268,Vourles,69,Rhône,4.75937,45.65059,204.59,1975-12-01,2026-12-16,DG385,Alluvions du Garon et bassin source de la Mouche,PUITS - VERGER (VOURLES - BRGM 69) - BSH
 BSS001URLS,07223C0113/S,69273,Corbas,69,Rhône,4.89994,45.6468,191.0,1990-08-17,2026-11-23,DG334,"Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et alluvions de l'Ozon",FORAGE - CHAMP ROCADE (CORBAS  - BRGM 69) - BSH
-BSS001USNJ,07224X0102/S,69277,Genas,69,Rhône,4.99864,45.71259,219.63,1971-03-13,2026-12-15,DG334,"Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et alluvions de l'Ozon",PIEZOMETRE - SOUS VOIRIE (GENAS  - BRGM 69) - BSH
+BSS001USNJ,07224X0102/S,69277,Genas,69,Rhône,4.99864,45.71259,219.63,1971-03-13,2026-12-19,DG334,"Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et alluvions de l'Ozon",PIEZOMETRE - SOUS VOIRIE (GENAS  - BRGM 69) - BSH
 BSS001USNN,07224X0106/S,69290,Saint-Priest,69,Rhône,4.9907,45.67922,231.47,1975-12-14,2026-12-16,DG334,"Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et alluvions de l'Ozon",PIEZOMETRE - VERIERE (SAINT-PRIEST - BRGM 69) - BSH
 BSS001USVQ,07225X0023/S,69133,Millery,69,Rhône,4.78207,45.63232,171.98,2007-03-16,2026-11-23,DG385,Alluvions du Garon et bassin source de la Mouche,FORAGE - RUINE (MILLERY - BRGM 69) - BSH
 BSS001UTZK,07228X0017/PZF,38480,Septème,38,Isère,4.99535,45.55552,230.99,2005-11-22,2026-12-08,DG319,"Alluvions des vallées de Vienne (Véga, Gère, Vesonne, Sévenne)",Piezometre - Champ gymnase (Septeme - BRGM 38)
@@ -1850,7 +1850,7 @@ BSS001ZWVW,08423X0067/PZ,26144,Grane,26,Drôme,4.92171,44.73123,145.0,1994-12-28
 BSS001ZWXR,08424X0006/F2,26125,Eurre,26,Drôme,4.95788,44.74191,155.0,1995-06-29,2026-12-17,DG337,Alluvions de la Drôme,PIEZOMETRE - CHAMP CAPTANT (EURRE - BRGM 26) - BSH
 BSS001ZXHD,08426X0133/P2,26337,Saulce-sur-Rhône,26,Drôme,4.80073,44.69109,97.0,2009-06-17,2026-12-17,,,PIEZOMETRE - REYS DE SAULCE (SAULCE SUR RHONE - 26)
 BSS001ZXRQ,08435X0010/NO8,26336,Saou,26,Drôme,5.0957,44.65625,387.07,1987-10-12,2026-12-17,DG127,Calcaires turoniens du Synclinal de Saou,PIEZOMETRE - LE PERTHUIS (SAOU - BRGM 26) - BSH
-BSS001ZXUQ,08437X0027/PZ,26122,Espenel,26,Drôme,5.22773,44.68841,282.0,2009-06-19,2026-12-15,,,PIEZOMETRE - LES PLOTS (ESPENEL - 26)
+BSS001ZXUQ,08437X0027/PZ,26122,Espenel,26,Drôme,5.22773,44.68841,282.0,2009-06-19,2026-12-16,,,PIEZOMETRE - LES PLOTS (ESPENEL - 26)
 BSS001ZYXL,08465X0019/S5,05029,Chabottes,05,Hautes-Alpes,6.17742,44.64734,1064.0,2005-04-13,2026-11-30,,,
 BSS001ZYXM,08465X0020/S6,05029,Chabottes,05,Hautes-Alpes,6.15186,44.64438,1044.0,2005-04-13,2026-11-30,,,
 BSS001ZYYK,08466X0009/F2,05145,Saint-Jean-Saint-Nicolas,05,Hautes-Alpes,6.26082,44.68095,1166.8,1989-07-12,2026-12-18,DG321,Alluvions du Drac amont et Séveraisse,Saint-Jean-Saint-Nicolas - Les Ricous
@@ -2766,7 +2766,7 @@ BSS002PMAT,12307X0011/KAWE1,97611,Mamoudzou,976,Mayotte,45.22084,-12.76911,12.83
 BSS002PMBF,12307X0023/KOUAL2,97611,Mamoudzou,976,Mayotte,45.17881,-12.80179,70.67,2000-09-27,2026-12-17,MG002,Volcanisme du massif du Mtsapere,PIÉZOMÈTRE DE KWALÉ 2 - MAMOUDZOU (976)
 BSS002PNML,12308X0086/PZ4,97608,Dzaoudzi,976,Mayotte,45.27976,-12.78593,21.01,2009-10-23,2026-12-17,MG003,Volcanisme de Petite Terre,PIÉZOMÈTRE DE LABATTOIR 4 - DZAOUDZI-LABATTOIR (976)
 BSS002PNXS,12312X0030/KAHA1,97614,Ouangani,976,Mayotte,45.12973,-12.82302,116.69,1992-11-13,2026-12-17,MG004,Volcanisme du massif du Digo,PIÉZOMÈTRE DE KAHANI 1 - OUANGANI (976)
-BSS002PNXW,12312X0034/MRERE1,97606,Chirongui,976,Mayotte,45.15869,-12.9067,18.51,1992-11-10,2026-12-16,MG005,Volcanisme du complexe Sud,PIÉZOMÈTRE DE MRERENI 1 CAMPAGNE 1999-2000 - CHIRONGUI (976)
+BSS002PNXW,12312X0034/MRERE1,97606,Chirongui,976,Mayotte,45.15869,-12.9067,18.51,1992-11-10,2026-12-20,MG005,Volcanisme du complexe Sud,PIÉZOMÈTRE DE MRERENI 1 CAMPAGNE 1999-2000 - CHIRONGUI (976)
 BSS002PNYJ,12312X0050/PORO,97606,Chirongui,976,Mayotte,45.1468,-12.89009,35.28,2003-11-19,2026-12-17,MG005,Volcanisme du complexe Sud,FORAGE DE POROANI
 BSS002PPKL,12313X0020/HANJ1,97607,Dembeni,976,Mayotte,45.2004,-12.87051,12.58,1992-11-10,2026-12-16,MG005,Volcanisme du complexe Sud,PIÉZOMÈTRE DE HAJANGUA 1- DEMBENI  (976)
 BSS002PPKM,12313X0021/TSARA1,97607,Dembeni,976,Mayotte,45.17288,-12.84018,12.43,2000-09-27,2026-12-17,MG005,Volcanisme du complexe Sud,FORAGE DE TSARARANO 1 - DEMBENI (976)
@@ -2949,10 +2949,10 @@ BSS004LJLV,BSS004LJLV/X,59105,Bouvignies,59,Nord,3.24424,50.43435,20.9,1999-09-1
 BSS004LJLY,BSS004LJLY/X,59632,Wallers,59,Nord,3.37569,50.37702,18.62,1999-09-15,2026-11-25,,,PIEZOMETRE 26
 BSS004LJMB,BSS004LJMB/X,59637,Wandignies-Hamage,59,Nord,3.33079,50.39225,17.31,1999-02-19,2026-11-26,,,PIEZOMETRE 8
 BSS004LLWY,BSS004LLWY/X,45308,Semoy,45,Loiret,1.9569,47.9343,112.54,2025-06-12,2026-11-26,GG135,Multicouches craie séno-turonienne et calcaires de Beauce sous forêt d'Orléans captifs,SEMOY (45) LA MONNERIE
-BSS004LPRJ,BSS004LPRJ/X,65463,Viella,65,Hautes-Pyrénées,0.01246,42.87548,866.62,2024-10-28,2026-12-17,FG051A,Terrains plissés du bassin versant du gave de Pau,
-BSS004LPRL,BSS004LPRL/X,65463,Viella,65,Hautes-Pyrénées,0.01429,42.87517,883.71,2024-10-28,2026-12-16,FG051A,Terrains plissés du bassin versant du gave de Pau,
-BSS004LPRZ,BSS004LPRZ/X,65463,Viella,65,Hautes-Pyrénées,0.01436,42.87768,818.0,2026-01-27,2026-12-17,FG051A,Terrains plissés du bassin versant du gave de Pau,
-BSS004LPSA,BSS004LPSA/X,65463,Viella,65,Hautes-Pyrénées,0.01528,42.8742,914.09,2024-10-28,2026-12-16,FG051A,Terrains plissés du bassin versant du gave de Pau,
+BSS004LPRJ,BSS004LPRJ/X,65463,Viella,65,Hautes-Pyrénées,0.01246,42.87548,866.62,2024-10-28,2026-12-19,FG051A,Terrains plissés du bassin versant du gave de Pau,PZ2
+BSS004LPRL,BSS004LPRL/X,65463,Viella,65,Hautes-Pyrénées,0.01429,42.87517,883.71,2024-10-28,2026-12-19,FG051A,Terrains plissés du bassin versant du gave de Pau,PZ3
+BSS004LPRZ,BSS004LPRZ/X,65463,Viella,65,Hautes-Pyrénées,0.01436,42.87768,818.0,2026-01-27,2026-12-19,FG051A,Terrains plissés du bassin versant du gave de Pau,PZ6
+BSS004LPSA,BSS004LPSA/X,65463,Viella,65,Hautes-Pyrénées,0.01528,42.8742,914.09,2024-10-28,2026-12-19,FG051A,Terrains plissés du bassin versant du gave de Pau,PZ8
 BSS004LPVX,BSS004LPVX/X,84127,Sérignan-du-Comtat,84,Vaucluse,4.82207,44.19549,70.0,2025-03-01,2026-10-31,DG218,Molasses miocènes du Comtat,FORAGE SCEA LAMBERT
 BSS004LPWY,BSS004LPWY/X,49167,Les Garennes sur Loire,49,Maine-et-Loire,-0.47764,47.38776,40.06,2024-10-17,2026-12-16,,,MARTIGNEAU
 BSS004LPXC,BSS004LPXC/X,49050,Brissac Loire Aubance,49,Maine-et-Loire,-0.44964,47.37392,61.92,2024-10-17,2026-12-17,,,ORGIGNE
